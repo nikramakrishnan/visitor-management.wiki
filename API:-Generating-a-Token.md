@@ -11,7 +11,7 @@ POST /authcred.php
      ?username={username}
      &password={password}
      [&device-info={device-info}
-     &debug]
+     &debug={value}]
 ```  
 
 ## Method URL
