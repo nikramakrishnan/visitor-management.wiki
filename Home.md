@@ -1,0 +1,3 @@
+**Visitor-Management** is a backend implementation in PHP for a Visitor Management System that can be used (On Desktop or to make an app) to record and track Visitors on a premises. VMS is being built ground-up with corporate-level security in mind, and with the latest and the fastest version of PHP. It implements token-based authentication and JSON to make it easy for apps to communicate with the back-end.
+
+Code and API Documentation **coming soon**!
