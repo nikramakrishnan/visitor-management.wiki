@@ -2,6 +2,10 @@ An access token is an opaque string that identifies a user, and can be used by t
 
 A client needs to obtain an Access Token in order to request information and communicate with the server. This access token is issued upon a successful login by the user, and expires every 30 days, after which, the user must authenticate again.  
 
+### Table of Contents
+* [[Generating Access Tokens|API: Generating a Token#generating-access-tokens]]
+   * [[Request|API: Generating a Token#request]]
+
 # Generating Access Tokens
 ## Request
 
