@@ -35,5 +35,48 @@ debug | int | See below for valid values
 * 0 = Disable debug mode (default)
 * 1 = Enable debug mode
 
+## Response
 
+The response generated will be in `JSON`.
 
+### Sample Response
+```json
+{
+  "success": true,
+  "data": {
+    "access_token": "6a9382f695dc36f38e46dc08726fc8a3a22a270f",
+    "expiry": 1501257349
+  }
+}
+```
+## Response Parameters
+### Successful Request
+name | type | description
+---- | ---- | -----------
+success | boolean | true - for successful request
+**data** | **JSON Obejct**| **Contains token information which may include the following:**
+access_token | string | Actual token. Used to send requests
+expiry | int | Expiry time of token (UNIX Timestamp)
+
+### Bad Request
+name | type | description
+---- | ---- | -----------
+success | boolean | false - for unsuccessful request
+**errors** | **JSON Object** | **Contains error information which may include the following:**
+post | string | Required POST data was not supplied
+credentials | string | Wrong credentials supplied (Wrong username/password)
+server | string | Server error
+
+### Debug Mode Enabled
+name | type | description
+---- | ---- | -----------
+**debug** | **JSON Object** | **Contains debugging data which may include the following:**
+mysql | string | Returns the MYSQL error when query fails
+username | string | Username not found
+password | string | Password incorrect
+
+**Note**: Returned only with debug mode enabled.
+
+# Best Practices
+
+* **Supplying Device Information**: It is recommended that the client supplies device information, so that sessions can be identified easily. Not doing so will lead to device info being displays as `Unknown`, and admin may deauthorize the device.
