@@ -3,6 +3,7 @@ An access token is an opaque string that identifies a user, and can be used by t
 A client needs to obtain an Access Token in order to request information and communicate with the server. This access token is issued upon a successful login by the user, and expires every 30 days, after which, the user must authenticate again.  
 
 # Generating Access Tokens
+## Request
 
 To generate an app access token, you need to make a API call:  
 ```
