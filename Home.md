@@ -3,6 +3,7 @@
 ## Resources
 
 * [[API: Generating a Token|API:-Generating-a-Token]]
+* [[API: Adding a Visitor|API:-Adding-a-Visitor]]
 
 ## Running on Local Server
 Make sure you have xampp 7.1.4+ installed.  
