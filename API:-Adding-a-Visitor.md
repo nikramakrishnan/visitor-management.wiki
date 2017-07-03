@@ -1,7 +1,21 @@
 **NOTE: This API is still under development and may undergo major changes without change in version number. This documentation may become **incomplete** or **incorrect** at any time, until this notice is removed.**  
 
 A visitor entry is a record of a person visiting someone or somewhere.
- 
+
+### Table of Contents
+* [Adding a Visitor Entry](#adding-a-visitor-entry)
+   * [Request](#request)
+   * [Method URL](#method-url)
+   * [Required Parameters](#required-parameters)
+   * [Optional Parameters](#optional-parameters)
+* [Response](#response)
+   * [Sample Response](#sample-response)
+   * [Response Parameters](#response-parameters)
+     * [Successful Request](#successful-request)
+     * [Bad Request](#bad-request)
+     * [Debug Mode Enabled](#debug-mode-enabled)
+* [Best Practices](#best-practices)
+
 ***
 # Adding a Visitor Entry
 
