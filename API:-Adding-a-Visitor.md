@@ -111,3 +111,10 @@ mysql | string | Returns the MYSQL error when query fails
 upload | string | Problems with uploading photo (server-side)
 
 **Note**: Returned only with debug mode enabled.
+
+# Best Practices
+
+* **Photo**: It is recommended that the photo is uploaded with the following specifications:
+   * Format: JPEG/PNG
+   * Size: Not more than 1MB (apply required lossless/lossy compression client-side)
+   * Make sure the loss in quality (in case of lossy compression) does not make the image too pixelated to be viewed on a computer screen.
