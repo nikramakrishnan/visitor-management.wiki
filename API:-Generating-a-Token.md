@@ -20,7 +20,7 @@ A client needs to obtain an Access Token in order to request information and com
 # Generating Access Tokens
 ## Request
 
-To generate an app access token, you need to make a API call to the `/v1/oauth` endpoint:  
+To generate an app access token, you need to make a API call to the `/v1/oauth/` endpoint:  
 * **NOTE**: The `authcred.php` endpoint is deprecated and will be removed in future revisions.  
 ```
 POST /v1/oauth/
@@ -32,6 +32,8 @@ POST /v1/oauth/
 
 ## Method URL
 `/v1/oauth/` 
+
+**NOTE**: Due to the how XAMPP Apache is configured, `POST` requests will be discarded if the trailing slash (`/`) is not added in the end of the URL. Please make sure to either use a trailing slash, or supply the request to `/v1/add/index.php`
 
 ## Required Parameters  
 name | type | description
@@ -81,7 +83,7 @@ success | boolean | false - for unsuccessful request
 **errors** | **JSON Object** | **Contains error information which may include the following:**
 post | string | Required POST data was not supplied
 credentials | string | Wrong credentials supplied (Wrong username/password)
-server | string | Server error
+server | string | Internal server error
 
 ### Debug Mode Enabled
 name | type | description
