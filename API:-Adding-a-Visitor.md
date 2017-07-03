@@ -72,11 +72,13 @@ debug | int | See below for valid values
 The response generated will be in `JSON`.
 
 ### Sample Response
+```
 {
   "success": true,
   "image_url": "65034595a070faf841654619627.jpg"
 }
 ```
+
 ## Response Parameters
 ### Successful Request
 name | type | description
