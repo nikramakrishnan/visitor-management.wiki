@@ -27,7 +27,7 @@ GET  /v1/get/
 Authorization: Token <access_token>
 ```  
 
-###Retrieve data for a specific visitor
+### Retrieve data for a specific visitor
 ```
 GET  /v1/get/<visitor-ID>
 Authorization: Token <access_token>
