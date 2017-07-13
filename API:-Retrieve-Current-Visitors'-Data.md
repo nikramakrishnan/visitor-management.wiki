@@ -3,7 +3,7 @@
 'Current Visitor' is defined as a visitor still inside the premises.
 
 ### Table of Contents
-* [Getting Visitors' Data](#Getting-Visitors'-Data)
+* [Getting Visitors' Data](#getting-visitors-data)
    * [Request](#request)
    * [Method URL](#method-url)
    * [Required Parameters](#required-parameters)
