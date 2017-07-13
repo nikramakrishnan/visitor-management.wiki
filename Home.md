@@ -4,6 +4,9 @@
 
 * [[API: Generating a Token|API:-Generating-a-Token]]
 * [[API: Adding a Visitor|API:-Adding-a-Visitor]]
+* [[API: Retrieve Current Visitors' Data|API:-Retrieve-Current-Visitors'-Data]]
+* [[API: Retrieve Visitor Photo|API:-Retrieve-Visitor-Photo]]
+* [[API: Visitor Exit Record|API:-Visitor-Exit-Record]]
 * [[API: Errors and Exceptions|API:-Errors-and-Exceptions]]
 
 ## Running on Local Server
