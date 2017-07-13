@@ -3,7 +3,7 @@
 A visitor photo is an image of a person visiting someone or somewhere, that is added when a visitor enters the premises.
 
 ### Table of Contents
-* [Get Visitor Photo](#Get-Visitor-Photo)
+* [Get Visitor Photo](#get-visitor-photo)
    * [Request](#request)
    * [Method URL](#method-url)
    * [Required Parameters](#required-parameters)
