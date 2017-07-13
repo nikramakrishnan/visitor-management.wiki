@@ -3,19 +3,15 @@
 'Current Visitor' is defined as a visitor still inside the premises.
 
 ### Table of Contents
-* [Adding a Visitor Entry](#adding-a-visitor-entry)
+* [Getting Visitors' Data](#Getting-Visitors'-Data)
    * [Request](#request)
    * [Method URL](#method-url)
    * [Required Parameters](#required-parameters)
-   * [Optional Parameters](#optional-parameters)
 * [Response](#response)
    * [Sample Response](#sample-response)
    * [Response Parameters](#response-parameters)
      * [Successful Request](#successful-request)
      * [Bad Request](#bad-request)
-     * [Debug Mode Enabled](#debug-mode-enabled)
-* [Best Practices](#best-practices)
-
 ***
 # Getting Visitors' Data
 
