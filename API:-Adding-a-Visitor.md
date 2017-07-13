@@ -89,7 +89,7 @@ The response generated will be in `JSON`.
 ```
 {
   "success": true,
-  "image_url": "65034595a070faf841654619627.jpg"
+  "visitor_id": "65034595a070faf841654619627"
 }
 ```
 
