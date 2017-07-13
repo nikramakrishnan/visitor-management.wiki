@@ -98,9 +98,7 @@ The response generated will be in `JSON`.
 name | type | description
 ---- | ---- | -----------
 success | boolean | true - for successful request
-**info** | **JSON Obejct**| **Contains response information which include the following:**
-image_url | string | URL for the image in /images/ folder.
-expiry | int | Expiry time of token (UNIX Timestamp)
+visitor_id | string | Unique ID for the visitor entry
 
 ### Bad Request
 name | type | description
@@ -116,6 +114,8 @@ format | string | Image file with correct extension not supplied (see above for 
 image | string | No image file supplied
 image_size | string | Image file is greater than maximum limit
 server | string | Internal server error
+
+Also may include general OAuth and Server errors as documented in [[API: Errors and Exceptions|API:-Errors-and-Exceptions]].
 
 ### Debug Mode Enabled
 name | type | description
