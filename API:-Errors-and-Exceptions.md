@@ -4,6 +4,22 @@
 
 This is a list of currently available Error codes and types. This can be used as a reference to fix problems with OAuth and API Requests. It also contains a description of server side errors.
 
+## Error Format
+
+Errors codes and types are sent as a part of the `errors` JSON Object. The following is an example of an error, where a `GET` request does not provide Authorization Header:
+
+```
+{
+    "success": false,
+    "errors": {
+        "headers": "An active access token must be used to query information about the current visitors.",
+        "type": "OAuthException",
+        "code": "1190"
+    }
+}
+```
+Check the respective API page for endpoint-specific error names.
+
 ### OAuthException - 1xxx
 
 Code| Name | Description
@@ -33,4 +49,4 @@ Code| Name | Description
 
 Code| Name | Description
 ---- | ---- | -----------
-5501 | Resource Unavailable | Temporary issue due to downtime or throttling. Wait and retry the operation.
+5501 | Server Issue | Temporary issue due to downtime or throttling. Wait and retry the operation.
