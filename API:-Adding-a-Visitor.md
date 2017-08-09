@@ -74,7 +74,11 @@ Some caveats:
 ## Optional Parameters  
 name | type | description
 ---- | ---- | -----------
+visitee_no | int | See below for valid values
 debug | int | See below for valid values
+
+### visitee_no
+The id of the visitee (person to visit), retrieved from `/get/visitee/` endpoint.
 
 ### debug
 **NOTE**: Will be only available in `Development` branch.
