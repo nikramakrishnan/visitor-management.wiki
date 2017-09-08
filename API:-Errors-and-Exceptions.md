@@ -36,6 +36,7 @@ Code| Name | Description
 2200 | Data Not Supplied | Required POST data was not provided
 2400 | Incorrect Data Format | Incorrect data format/Data is too large
 2415 | Unsupported Media Format | Unsupported media type
+2600 | Unknown Path Components | The API Endpoint does not exist or the URL parameters include unrecognized paths
 3100 | GET Data Not Supplied | Required get data not provided
 3404 | Object Not Found | Object does not exist
 
