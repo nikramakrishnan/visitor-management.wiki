@@ -105,19 +105,14 @@ success | boolean | true - for successful request
 visitor_id | string | Unique ID for the visitor entry
 
 ### Bad Request
-name | type | description
+Code | Name | Description
 ---- | ---- | -----------
 success | boolean | false - for unsuccessful request
 **errors** | **JSON Object** | **Contains error information which may include the following:**
-post | string | Required POST data was not supplied
-access_token | string | Invalid/expired access token supplied (Require re-authentication)
-cardno | string | Incorrect format for card number (see above for accepted formats)
-mobile | string | Incorrect format for mobile number (see above for accepted formats)
-purpose | string | Incorrect purpose data supplied (see above for accepted formats)
-format | string | Image file with correct extension not supplied (see above for accepted extensions)
-image | string | No image file supplied
-image_size | string | Image file is greater than maximum limit
-server | string | Internal server error
+2301 | Incorrect format | Incorrect format for card number (see above for accepted formats)
+2302 | Incorrect format | Incorrect format for mobile number (see above for accepted formats)
+2303 | Incorrect format | Incorrect purpose data supplied (see above for accepted formats)
+2415 | Incorrect image extension | Image file with correct extension not supplied (see above for accepted extensions)
 
 Also may include general OAuth and Server errors as documented in [[API: Errors and Exceptions|API:-Errors-and-Exceptions]].
 
