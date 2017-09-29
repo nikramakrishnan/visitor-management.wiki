@@ -12,13 +12,18 @@ Errors codes and types are sent as a part of the `errors` JSON Object. The follo
 {
     "success": false,
     "errors": {
-        "headers": "An active access token must be used to query information about the current visitors.",
+        "message": "An active access token must be used to query information about the current visitors.",
         "type": "OAuthException",
         "code": "1190"
     }
 }
 ```
-Check the respective API page for endpoint-specific error names.
+All errors comprise of three parts:
+* message: Human-readable error message.
+* type: Error type (See below for available types).
+* code: Error codes for that error (See below for available error codes).
+
+Check the respective API page for endpoint-specific errors.
 
 ### OAuthException - 1xxx
 
