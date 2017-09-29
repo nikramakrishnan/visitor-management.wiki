@@ -74,6 +74,6 @@ name | string | Visitee name
 name | type | description
 ---- | ---- | -----------
 success | boolean | false - for unsuccessful request
-**errors** | **JSON Object** | **Contains error information which may include the following:**
+**errors** | **JSON Object** | **Contains error information (see error documentation)**
 
 Includes general OAuth and Server errors as documented in [[API: Errors and Exceptions|API:-Errors-and-Exceptions]].
