@@ -81,11 +81,8 @@ name | type | description
 ---- | ---- | -----------
 success | boolean | false - for unsuccessful request
 **errors** | **JSON Object** | **Contains error information which may include the following:**
-post | string | Required POST data was not supplied
-credentials | string | Wrong credentials supplied (Wrong username/password)
-server | string | Internal server error
 
-All general errors include error types and codes as documented in [[API: Errors and Exceptions|API:-Errors-and-Exceptions]].
+OAuth errors in the `errors` object are documented in [[API: Errors and Exceptions|API:-Errors-and-Exceptions]].
 
 ### Debug Mode Enabled
 name | type | description
