@@ -21,7 +21,6 @@ A client needs to obtain an Access Token in order to request information and com
 ## Request
 
 To generate an app access token, you need to make a API call to the `/v1/oauth/` endpoint:  
-* **NOTE**: The `authcred.php` endpoint is deprecated and will be removed in future revisions.  
 ```
 POST /v1/oauth/
      ?username={username}
