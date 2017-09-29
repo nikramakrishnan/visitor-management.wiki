@@ -51,12 +51,7 @@ image | multipart/form-data | Image file (see below for accepted formats)
 **access_token** | string | The user's access token
  
 ### Purpose
-**Note**: The interface currently has sample purpose responses, that should be changed and associated as required.
-* 1 = Reason 1
-* 2 = Reason 2
-* 3 = Reason 3
-* 4 = Reason 4
-* 5 = Reason 5
+The purpose is a string (max. length = 50). It should ideally be short and precise, such as 'Delivery', or 'Meeting' etc.
 
 ### Image
 The image must be sent as a `multipart/form-data` with correct request headers.  
