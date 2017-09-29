@@ -60,8 +60,8 @@ name | type | description
 ---- | ---- | -----------
 success | boolean | false - for unsuccessful request
 **errors** | **JSON Object** | **Contains error information which may include the following:**
-no_data | string | Invalid visitor ID (APIMethodException 1404)
-image | string | Image not available (RequestedObjectException 4515)
+3404 | string | Invalid visitor ID (APIMethodException)
+4515 | string | Image not available (RequestedObjectException 4515)
 
 Also may include general OAuth and Server errors as documented in [[API: Errors and Exceptions|API:-Errors-and-Exceptions]].
 
