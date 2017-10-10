@@ -24,14 +24,14 @@ if you have already cloned the repository, run -
 git pull
 ```
 
-Switch to the `skeleton` branch -
+Switch to the `development` branch (**Warning**: This is unstable!) -
 ```bash
-git checkout skeleton
+git checkout development
 ```
 
 Now, start Apache and MySQL, and create a database named `vms`, if not already exists.  
 
-Now import the `vms.sql` file in the database to create the required table(s).  
+Now import the `vms(x.y).sql` file in the database to create the required table(s).  
 
 The VMS is now ready to work!  
 
