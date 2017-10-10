@@ -29,10 +29,10 @@ Check the respective API page for endpoint-specific errors.
 
 Code| Name | Description
 ---- | ---- | -----------
-1403 | API Session | This means that the login status or access token has expired, been revoked, or is otherwise invalid
-1190 | Access Token Missing | Access Token not provided as Authorization header or access token not provided in correct format in header.
 1142 | Wrong Credentials | Credentials provided are wrong
 1157 | Auth Data Missing | Required authentication data not provided
+1190 | Access Token Missing | Access Token not provided as Authorization header or access token not provided in correct format in header
+1403 | API Session | This means that the login status or access token has expired, been revoked, or is otherwise invalid
 
 ### APIMethodException - 2xxx/3xxx
 
