@@ -95,4 +95,4 @@ password | string | Password incorrect
 
 # Best Practices
 
-* **Supplying Device Information**: It is recommended that the client supplies device information, so that sessions can be identified easily. Not doing so will default device info to `Unknown`, and may lead to deauthorization the device.
+* **Supplying Device Information**: It is recommended that the client supplies device information, so that sessions can be identified easily. Not doing so will default device info to `Unknown`, and may lead to deauthorization of the device.
